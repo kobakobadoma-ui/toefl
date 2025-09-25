@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Планы и цены</title>
+  <link rel="stylesheet" href="./css/style.css"/>
+</head>
+<body class="pricing-page">
+  <!-- Шапка как на главной -->
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="logo" href="./index.html">
+        <img src="./assets/images/logo.png" alt="TOEFL iBT"/>
+        <span>TOEFL iBT</span>
+      </a>
+      <nav class="nav" id="nav">
+        <a class="nav__link" href="./index.html">Главная</a>
+        <a class="nav__link is-active" href="./pricing.html">Планы и цены</a>
+        <a class="nav__link" href="./search.html">Поиск</a>
+        <a class="nav__link" href="./fulltest.html">Диагностический тест</a>
+        <a class="nav__link" href="./progress.html">Прогресс</a>
+        <a class="nav__cta" href="./login.html">Попробовать бесплатно</a>
+      </nav>
+      <button class="burger" id="burger" aria-label="Меню" aria-controls="nav" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="container pricing-hero">
+      <h1>Планы и цены</h1>
+      <p class="muted">Выберите срок доступа и начните подготовку уже сегодня. Гарантия улучшения балла.</p>
+    </section>
+
+    <!-- Гарантия -->
+    <section class="container guarantee">
+      <div class="guarantee__box">
+        <strong>Гарантия возврата денег</strong> если вы не улучшите результат при соблюдении плана обучения.
+      </div>
+    </section>
+
+    <!-- Карточки планов -->
+    <section class="container plans">
+      <!-- Custom -->
+      <article class="plan">
+        <header class="plan__head">
+          <h2 class="plan__name">Custom</h2>
+          <span class="plan__tag">Для самостоятельных</span>
+        </header>
+
+        <div class="plan__price">
+          <div class="plan__price-main"><span class="js-price" data-plan="custom" data-months="1">89</span><small> USD</small></div>
+          <label class="plan__term">
+            <select class="select js-term" data-plan="custom">
+              <option value="1" selected>1 месяц</option>
+              <option value="3">3 месяца</option>
+              <option value="6">6 месяцев</option>
+              <option value="12">12 месяцев</option>
+            </select>
+          </label>
+        </div>
+
+        <ul class="plan__list">
+          <li><b>1000+</b> практических вопросов TOEFL</li>
+          <li><b>4000+</b> слов TOEFL</li>
+          <li><b>200</b> уроков в учебном плане</li>
+          <li><b>21</b> полноформатный симулятор (2 часа)</li>
+          <li>5 проверок Speaking</li>
+          <li>10 проверок Writing</li>
+          <li>20 AI-подсказок</li>
+        </ul>
+
+        <div class="plan__cta">
+          <a href="./login.html" class="btn btn--ghost">Демо</a>
+          <a href="./checkout.html?plan=custom" class="btn btn--primary">Выбрать</a>
+        </div>
+      </article>
+
+      <!-- Premium (выделенный) -->
+      <article class="plan plan--featured">
+        <header class="plan__head">
+          <h2 class="plan__name">Premium</h2>
+          <span class="plan__tag plan__tag--accent">Самый популярный</span>
+        </header>
+
+        <div class="plan__price">
+          <div class="plan__price-main"><span class="js-price" data-plan="premium" data-months="12">249</span><small> USD</small></div>
+          <label class="plan__term">
+            <select class="select js-term" data-plan="premium">
+              <option value="1">1 месяц</option>
+              <option value="3">3 месяца</option>
+              <option value="6">6 месяцев</option>
+              <option value="12" selected>12 месяцев</option>
+            </select>
+          </label>
+        </div>
+
+        <ul class="plan__list">
+          <li><b>1000+</b> практических вопросов TOEFL</li>
+          <li><b>4000+</b> слов TOEFL</li>
+          <li><b>200</b> уроков в учебном плане</li>
+          <li><b>21</b> полноформатный симулятор (2 часа)</li>
+          <li><b>20</b> проверок Speaking</li>
+          <li><b>30</b> проверок Writing</li>
+          <li><b>50</b> AI-подсказок</li>
+          <li>Ответы преподавателя 1-на-1</li>
+        </ul>
+
+        <div class="plan__cta">
+          <a href="./login.html" class="btn btn--ghost">Демо</a>
+          <a href="./checkout.html?plan=premium" class="btn btn--primary">Купить</a>
+        </div>
+      </article>
+
+      <!-- Last Minute -->
+      <article class="plan">
+        <header class="plan__head">
+          <h2 class="plan__name">Last Minute</h2>
+          <span class="plan__tag">На последнюю неделю</span>
+        </header>
+
+        <div class="plan__price">
+          <div class="plan__price-main"><span class="js-price" data-plan="last" data-months="0.25">49</span><small> USD</small></div>
+          <label class="plan__term">
+            <select class="select js-term" data-plan="last">
+              <option value="0.25" selected>7 дней</option>
+              <option value="1">1 месяц</option>
+              <option value="3">3 месяца</option>
+            </select>
+          </label>
+        </div>
+
+        <ul class="plan__list">
+          <li><b>1000+</b> практических вопросов TOEFL</li>
+          <li><b>4000+</b> слов TOEFL</li>
+          <li><b>200</b> уроков в учебном плане</li>
+          <li><b>21</b> полноформатный симулятор (2 часа)</li>
+          <li><b>5</b> AI-подсказок</li>
+        </ul>
+
+        <div class="plan__cta">
+          <a href="./login.html" class="btn btn--ghost">Демо</a>
+          <a href="./checkout.html?plan=last" class="btn btn--primary">Выбрать</a>
+        </div>
+      </article>
+    </section>
+
+    <!-- Примечания -->
+    <section class="container notes">
+      <ul class="notes__list">
+        <li>Цены указаны в USD. НДС/налоги зависят от страны оплаты.</li>
+        <li>Купоны и скидки можно применить на этапе оплаты.</li>
+        <li>Отмена автопродления в любой момент в личном кабинете.</li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- Футер как на главной -->
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-left">
+      <img src="./assets/images/logo.png" alt="Логотип">
+      <span>EduPlatform</span>
+    </div>
+
+    <nav class="footer-nav">
+      <a href="./faq.html">FAQ</a>
+      <a href="./policy.html">Политика</a>
+      <a href="./terms.html">Условия</a>
+      <a href="./refund.html">Возврат</a>
+      <a href="./contacts.html">Контакты</a>
+    </nav>
+
+<div class="footer-cta">
+  <a class="btn btn--ghost" href="https://t.me/topchanistan" target="_blank" rel="noopener noreferrer">
+    Связаться с поддержкой
+  </a>
+  <a class="btn btn--primary" href="./pricing.html">Купить план</a>
+</div>
+
+
+    <div class="footer-copy">© 2025 TOEFL iBT Platform</div>
+  </div>
+</footer>
+
+  <script src="./js/app.js"></script>
+</body>
+</html>

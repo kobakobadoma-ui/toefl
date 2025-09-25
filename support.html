@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Поддержка & FAQ</title>
+  <link rel="stylesheet" href="./css/style.css"/>
+</head>
+<body class="support-page">
+  <!-- шапка как на главной -->
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="logo" href="./index.html">
+        <img src="./assets/images/logo.png" alt="TOEFL iBT"/>
+        <span>TOEFL iBT</span>
+      </a>
+      <nav class="nav" id="nav">
+        <a class="nav__link" href="./index.html">Главная</a>
+        <a class="nav__link" href="./search.html">Поиск</a>
+        <a class="nav__link" href="./fulltest.html">Диагностический тест</a>
+        <a class="nav__link" href="./pricing.html">Планы и цены</a>
+        <a class="nav__link is-active" href="./support.html">Поддержка & FAQ</a>
+        <a class="nav__cta" href="./login.html">Войти</a>
+      </nav>
+      <button class="burger" id="burger" aria-label="Меню" aria-controls="nav" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="container support-hero">
+      <h1>Support & FAQ</h1>
+      <p class="muted">Ответы на самые частые вопросы и быстрый способ связаться с нами.</p>
+    </section>
+
+    <!-- Верхний блок: селект + ответ | карточка контакта -->
+    <section class="container support-top">
+      <div class="support-left card">
+        <label class="select-line">
+          <select class="select js-support-select" aria-label="Выберите вопрос">
+            <option value="payment">Оплата и подписка</option>
+            <option value="account">Проблемы со входом</option>
+            <option value="lessons">Доступ к урокам</option>
+            <option value="test">Диагностический тест</option>
+            <option value="refund">Возврат</option>
+          </select>
+        </label>
+
+        <article class="reply">
+          <header class="reply__head">
+            <div class="from">
+              <b>Поддержка EduPlatform</b> &lt;support@eduplatform.com&gt;
+              <div class="to">to Student</div>
+            </div>
+          </header>
+          <div class="reply__body js-reply">
+            <!-- сюда JS подставит текст -->
+          </div>
+        </article>
+      </div>
+
+      <aside class="support-right card">
+        <h3>Не нашли ответ?</h3>
+        <p class="muted">Напишите нам — поможем в течение 24 часов.</p>
+        <div class="contact-line">
+          <span>✉️</span>
+          <a class="link" href="mailto:Harris.qasim89@gmail.com">Harris.qasim89@gmail.com</a>
+        </div>
+        <a class="btn btn--primary" href="mailto:Harris.qasim89@gmail.com">Написать на почту</a>
+      </aside>
+    </section>
+
+    <!-- FAQ -->
+    <section class="container faq">
+      <h2>Frequently Asked Questions</h2>
+
+      <ul class="accordion">
+        <li class="acc">
+          <button class="acc__btn">Как активировать подписку после оплаты?</button>
+          <div class="acc__panel">
+            Подписка активируется автоматически в течение 1–2 минут после успешного платежа.
+            Если не активировалась — перезайдите в аккаунт. Всё ещё не работает? Напишите нам на
+            <a href="mailto:Harris.qasim89@gmail.com">Harris.qasim89@gmail.com</a>.
+          </div>
+        </li>
+        <li class="acc">
+          <button class="acc__btn">Могу ли я заморозить подписку?</button>
+          <div class="acc__panel">
+            Да, 1 раз в период подписки. Заморозка доступна в личном кабинете → «Подписка».
+          </div>
+        </li>
+        <li class="acc">
+          <button class="acc__btn">Возврат средств</button>
+          <div class="acc__panel">
+            Доступен в течение 7 дней при отсутствии существенного прогресса и выполненных тестов.
+            Запрос оформляется через поддержку.
+          </div>
+        </li>
+        <li class="acc">
+          <button class="acc__btn">Почему не видно некоторые уроки?</button>
+          <div class="acc__panel">
+            Проверьте активность подписки и выбранный план. Уроки уровня B2–C1 доступны в планах Custom и Premium.
+          </div>
+        </li>
+        <li class="acc">
+          <button class="acc__btn">Есть ли мобильное приложение?</button>
+          <div class="acc__panel">
+            Пока веб-версия. Сайт полностью адаптивен и хорошо работает на телефонах.
+          </div>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- футер как на главной -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-left">
+        <img src="./assets/images/logo.png" alt="TOEFL iBT"/>
+        <span>EduPlatform</span>
+      </div>
+      <nav class="footer-nav">
+        <a href="./faq.html">FAQ</a>
+        <a href="./policy.html">Политика</a>
+        <a href="./terms.html">Условия</a>
+        <a href="./refund.html">Возврат</a>
+        <a href="./contacts.html">Контакты</a>
+      </nav>
+      <div class="footer-cta">
+        <a class="btn btn--ghost" href="./support.html">Связаться</a>
+        <a class="btn btn--primary" href="./pricing.html">Купить план</a>
+      </div>
+    </div>
+    <div class="footer-copy">© 2025 TOEFL iBT Platform</div>
+  </footer>
+
+  <script src="./js/app.js"></script>
+</body>
+</html>

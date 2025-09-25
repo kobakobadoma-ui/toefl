@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Полный пробный тест — EduPlatform</title>
+  <link rel="stylesheet" href="./css/style.css"/>
+</head>
+<body class="fulltest-page">
+<header class="site-header">
+  <div class="container header-row">
+    <a class="logo" href="./index.html"><img src="./assets/images/logo.png" alt=""/><span>EduPlatform</span></a>
+    <nav class="nav" id="nav">
+      <a class="nav__link" href="./index.html">Главная</a>
+      <a class="nav__link" href="./search.html">Поиск</a>
+      <a class="nav__link is-active" href="./fulltest.html">Диагностический тест</a>
+      <a class="nav__link" href="./progress.html">Прогресс</a>
+      <a class="nav__link" href="./pricing.html">Планы</a>
+      <a class="nav__link" href="./support.html">Поддержка & FAQ</a>
+      <a class="nav__cta" href="./login.html">Войти</a>
+    </nav>
+    <button class="burger" id="burger" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+  <section class="container test-head">
+    <div class="test-head__left">
+      <h1>Полный пробный тест</h1>
+      <div class="muted small">Reading • Listening • Speaking • Writing</div>
+    </div>
+    <div class="test-head__right">
+      <div class="timer" id="testTimer" title="Оставшееся время">--:--</div>
+      <button class="btn btn--ghost" id="pauseBtn">Пауза</button>
+      <button class="btn btn--primary" id="submitBtn">Завершить</button>
+    </div>
+  </section>
+
+  <section class="container test-body">
+    <aside class="test-nav" id="testNav">
+      <!-- список номеров вопросов -->
+    </aside>
+
+    <section class="test-work">
+      <div id="qArea" class="card">
+        <!-- сюда рендерится текущий вопрос -->
+      </div>
+
+      <div class="test-actions">
+        <button class="btn btn--ghost" id="prevQ">← Предыдущий</button>
+        <button class="btn btn--primary" id="nextQ">Следующий →</button>
+      </div>
+    </section>
+
+    <aside class="test-side">
+      <div class="card">
+        <h3>Пояснение</h3>
+        <div id="explainBox" class="muted">Выберите ответ, чтобы увидеть пояснение.</div>
+      </div>
+
+      <div class="card">
+        <h3>Навыки</h3>
+        <ul class="taglist" id="skillList"></ul>
+      </div>
+    </aside>
+  </section>
+
+  <section class="container" id="resultArea" style="display:none;">
+    <div class="card">
+      <h2>Результаты</h2>
+      <div class="grid4">
+        <div class="resbox"><div class="muted small">Верных</div><div class="h5" id="rCorrect">—</div></div>
+        <div class="resbox"><div class="muted small">Всего</div><div class="h5" id="rTotal">—</div></div>
+        <div class="resbox"><div class="muted small">Процент</div><div class="h5" id="rPercent">—</div></div>
+        <div class="resbox"><div class="muted small">Оценка</div><div class="h5" id="rScore">—</div></div>
+      </div>
+
+      <h3 style="margin-top:10px;">По навыкам</h3>
+      <ul class="skills-break" id="rSkills"></ul>
+
+      <div class="gap8"></div>
+      <h3>Рекомендации</h3>
+      <ul id="rRecs"></ul>
+
+      <div class="gap8"></div>
+      <a class="btn btn--primary" href="./search.html">Перейти к урокам</a>
+      <a class="btn btn--ghost" href="./progress.html">Смотреть прогресс</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-left">
+      <img src="./assets/images/logo.png" alt="Логотип">
+      <span>EduPlatform</span>
+    </div>
+
+    <nav class="footer-nav">
+      <a href="./faq.html">FAQ</a>
+      <a href="./policy.html">Политика</a>
+      <a href="./terms.html">Условия</a>
+      <a href="./refund.html">Возврат</a>
+      <a href="./contacts.html">Контакты</a>
+    </nav>
+
+<div class="footer-cta">
+  <a class="btn btn--ghost" href="https://t.me/topchanistan" target="_blank" rel="noopener noreferrer">
+    Связаться с поддержкой
+  </a>
+  <a class="btn btn--primary" href="./pricing.html">Купить план</a>
+</div>
+
+
+    <div class="footer-copy">© 2025 TOEFL iBT Platform</div>
+  </div>
+</footer>
+
+<script src="./js/test-full.js"></script>
+<script src="./js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Гайды по TOEFL</title>
+  <link rel="stylesheet" href="./css/style.css"/>
+</head>
+<body class="blog-page">
+  <!-- Шапка как на главной (кнопка «Гайды» активна) -->
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="logo" href="./index.html"><img src="./assets/images/logo.png" alt=""/><span>TOEFL iBT</span></a>
+      <nav class="nav" id="nav">
+        <a class="nav__link" href="./index.html">Главная</a>
+        <a class="nav__link is-active" href="./guides.html">Гайды</a>
+        <a class="nav__link" href="./search.html">Поиск</a>
+        <a class="nav__link" href="./fulltest.html">Диагностический тест</a>
+        <a class="nav__link" href="./pricing.html">Планы</a>
+        <a class="nav__cta" href="./login.html">Войти</a>
+      </nav>
+      <button class="burger" id="burger" aria-label="Меню" aria-controls="nav" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="container blog-hero">
+      <h1>Гайды по TOEFL</h1>
+      <p class="muted">Свежие изменения формата, стратегии и пошаговые инструкции.</p>
+
+      <div class="blog-controls">
+        <div class="chips">
+          <button class="chip js-blog-chip is-active" data-cat="all">Все</button>
+          <button class="chip js-blog-chip" data-cat="changes">Изменения формата</button>
+          <button class="chip js-blog-chip" data-cat="reading">Reading</button>
+          <button class="chip js-blog-chip" data-cat="listening">Listening</button>
+          <button class="chip js-blog-chip" data-cat="speaking">Speaking</button>
+          <button class="chip js-blog-chip" data-cat="writing">Writing</button>
+        </div>
+        <input class="blog-search" type="search" placeholder="Поиск по гайдам…"/>
+      </div>
+    </section>
+
+    <section class="container blog-grid">
+      <!-- Карточки статей (демо) -->
+      <article class="post" data-cat="changes">
+        <a class="post__cover" href="./guide-new-toefl-format.html" aria-label="Открыть"></a>
+        <div class="post__body">
+          <a class="post__title" href="./guide-new-toefl-format.html">Новое: изменения формата TOEFL</a>
+          <p class="post__excerpt">Разбираем, что поменялось в структуре теста, таймингах и оценивании.</p>
+          <div class="post__meta">Обновлено: 09.2025 • 7 мин чтения</div>
+        </div>
+      </article>
+
+      <article class="post" data-cat="reading">
+        <a class="post__cover" href="./guide-reading-strategy.html"></a>
+        <div class="post__body">
+          <a class="post__title" href="./guide-reading-strategy.html">Стратегия Reading: как уложиться во время</a>
+          <p class="post__excerpt">Схема сканирования, разбор типов вопросов и частые ловушки.</p>
+          <div class="post__meta">07.2025 • 6 мин</div>
+        </div>
+      </article>
+
+      <article class="post" data-cat="speaking">
+        <a class="post__cover" href="./guide-speaking-templates.html"></a>
+        <div class="post__body">
+          <a class="post__title" href="./guide-speaking-templates.html">Шаблоны Speaking: быстрый старт</a>
+          <p class="post__excerpt">Готовые фреймы для Independent/Integrated ответов.</p>
+          <div class="post__meta">06.2025 • 5 мин</div>
+        </div>
+      </article>
+      <!-- добавляй по аналогии -->
+    </section>
+
+    <nav class="container blog-pagination">
+      <button class="page-btn is-disabled" aria-disabled="true">← Назад</button>
+      <button class="page-btn is-active">1</button>
+      <button class="page-btn">2</button>
+      <button class="page-btn">Вперёд →</button>
+    </nav>
+  </main>
+
+  <!-- футер как везде -->
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-left">
+      <img src="./assets/images/logo.png" alt="Логотип">
+      <span>EduPlatform</span>
+    </div>
+
+    <nav class="footer-nav">
+      <a href="./faq.html">FAQ</a>
+      <a href="./policy.html">Политика</a>
+      <a href="./terms.html">Условия</a>
+      <a href="./refund.html">Возврат</a>
+      <a href="./contacts.html">Контакты</a>
+    </nav>
+
+<div class="footer-cta">
+  <a class="btn btn--ghost" href="https://t.me/topchanistan" target="_blank" rel="noopener noreferrer">
+    Связаться с поддержкой
+  </a>
+  <a class="btn btn--primary" href="./pricing.html">Купить план</a>
+</div>
+
+
+    <div class="footer-copy">© 2025 TOEFL iBT Platform</div>
+  </div>
+</footer>
+
+  <script src="./js/app.js"></script>
+</body>
+</html>

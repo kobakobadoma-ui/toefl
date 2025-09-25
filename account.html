@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Личный кабинет - TOEFL iBT</title>
+  <link rel="stylesheet" href="./css/style.css"/>
+</head>
+<body class="account-page">
+<header class="site-header">
+  <div class="container header-row">
+    <a class="logo" href="./index.html"><img src="./assets/images/logo.png" alt=""/><span>TOEFL iBT</span></a>
+    <nav class="nav" id="nav">
+      <a class="nav__link" href="./index.html">Главная</a>
+      <a class="nav__link" href="./search.html">Поиск</a>
+      <a class="nav__link" href="./pricing.html">Планы</a>
+      <a class="nav__link" href="./support.html">Поддержка & FAQ</a>
+      <a class="nav__cta" href="./login.html">Войти</a>
+    </nav>
+    <button class="burger" id="burger" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+  <section class="container account">
+    <h1>Личный кабинет</h1>
+
+    <div class="acc-layout">
+      <!-- side menu -->
+      <aside class="acc-side">
+        <button class="acc-tab is-active" data-tab="profile">Профиль</button>
+        <button class="acc-tab" data-tab="progress">Прогресс</button>
+        <button class="acc-tab" data-tab="plans">Подписки</button>
+        <button class="acc-tab" data-tab="courses">Мои курсы</button>
+        <button class="acc-tab" data-tab="settings">Настройки</button>
+        <button class="acc-tab" data-tab="security">Безопасность</button>
+        <button class="acc-tab" data-tab="support">Поддержка</button>
+
+      </aside>
+
+      <!-- content -->
+      <div class="acc-content">
+<section class="acc-panel" id="tab-courses">
+  <div class="card">
+    <div class="row-between">
+      <h3>Мои курсы</h3>
+      <div class="filters">
+        <select id="courseFilter" class="inp" style="max-width:200px;">
+          <option value="all">Все</option>
+          <option value="progress">В процессе</option>
+          <option value="done">Завершено</option>
+          <option value="not">Не начато</option>
+        </select>
+      </div>
+    </div>
+    <ul class="course-list" id="courseList"></ul>
+  </div>
+</section>
+<section class="acc-panel" id="tab-settings">
+  <div class="card">
+    <h3>Настройки профиля</h3>
+    <div class="grid2">
+      <label class="field">
+        <span>Имя</span>
+        <input class="inp" id="stName" type="text" placeholder="Ваше имя"/>
+      </label>
+      <label class="field">
+        <span>Email</span>
+        <input class="inp" id="stEmail" type="email" placeholder="you@mail.com"/>
+      </label>
+      <label class="field">
+        <span>Язык интерфейса</span>
+        <select class="inp" id="stLang">
+          <option value="ru">Русский</option>
+          <option value="en">English</option>
+        </select>
+      </label>
+      <label class="field">
+        <span>Часовой пояс</span>
+        <select class="inp" id="stTz">
+          <option value="Asia/Dushanbe">Asia/Dushanbe</option>
+          <option value="Europe/Moscow">Europe/Moscow</option>
+          <option value="UTC">UTC</option>
+        </select>
+      </label>
+    </div>
+
+    <div class="gap8"></div>
+    <h4>Уведомления</h4>
+    <label class="check"><input type="checkbox" id="stN1"/><span>Email: напоминания</span></label>
+    <label class="check"><input type="checkbox" id="stN2"/><span>Email: покупки и счета</span></label>
+
+    <div class="gap8"></div>
+    <h4>Смена пароля</h4>
+    <div class="grid2">
+      <input class="inp" id="stPwd1" type="password" placeholder="Новый пароль (мин. 6)"/>
+      <input class="inp" id="stPwd2" type="password" placeholder="Повтор пароля"/>
+    </div>
+
+    <div class="gap8"></div>
+    <button class="btn btn--primary" id="stSave">Сохранить настройки</button>
+  </div>
+</section>
+<section class="acc-panel" id="tab-security">
+  <div class="card">
+    <h3>Безопасность</h3>
+    <label class="check"><input type="checkbox" id="sec2fa"/><span>Включить двухфакторную аутентификацию (2FA)</span></label>
+    <div class="muted small">Демо: локальная настройка. Позже подключим реальный 2FA.</div>
+
+    <div class="gap8"></div>
+    <h4>Активные сессии</h4>
+    <ul class="sessions" id="sessions"></ul>
+    <button class="btn btn--ghost" id="secLogoutAll">Выйти на всех устройствах</button>
+
+    <div class="gap8"></div>
+    <h4>Резервные коды</h4>
+    <div class="muted small" id="secCodesHint">Коды не сгенерированы.</div>
+    <button class="btn btn--primary" id="secGenCodes">Сгенерировать</button>
+  </div>
+</section>
+<section class="acc-panel" id="tab-support">
+  <div class="card">
+    <h3>Поддержка</h3>
+    <div class="grid2">
+      <input class="inp" id="supSubject" placeholder="Тема обращения"/>
+      <select class="inp" id="supType">
+        <option value="question">Вопрос</option>
+        <option value="bug">Ошибка/Баг</option>
+        <option value="idea">Предложение</option>
+      </select>
+    </div>
+    <div class="gap8"></div>
+    <textarea class="inp" id="supText" rows="5" placeholder="Опишите проблему или вопрос"></textarea>
+    <div class="gap8"></div>
+    <button class="btn btn--primary" id="supSend">Отправить</button>
+    <a class="btn btn--ghost" href="mailto:Harris.qasim89@gmail.com">Написать на почту</a>
+
+    <div class="gap8"></div>
+    <h4>Мои обращения</h4>
+    <ul class="tickets" id="supList"></ul>
+  </div>
+</section>
+
+        <!-- Профиль -->
+        <section class="acc-panel is-active" id="tab-profile">
+          <div class="card">
+            <div class="profile-row">
+<div class="avatar" id="accAvatar" title="Изменить фото"></div>
+<input type="file" id="accAvatarInput" accept="image/*" hidden>
+
+
+              <div>
+                <div class="muted small">Имя</div>
+                <input class="inp" id="accName" type="text" />
+                <div class="muted small" style="margin-top:8px;">Email</div>
+                <div id="accEmail" class="h5">—</div>
+                <div class="gap8"></div>
+                <button class="btn btn--primary" id="saveProfile">Сохранить</button>
+                <button class="btn btn--ghost" id="logoutBtn">Выйти</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Прогресс -->
+        <section class="acc-panel" id="tab-progress">
+          <div class="card">
+            <h3>Общий прогресс</h3>
+            <div class="progress-cards">
+              <div class="pc">
+                <div class="muted small">Баллы (оценка)</div>
+                <div class="h5" id="pScore">—</div>
+              </div>
+              <div class="pc">
+                <div class="muted small">Выполнено заданий</div>
+                <div class="h5" id="pDone">—</div>
+              </div>
+              <div class="pc">
+                <div class="muted small">Активные дни</div>
+                <div class="h5" id="pDays">—</div>
+              </div>
+            </div>
+
+            <h3 style="margin-top:10px;">Навыки</h3>
+            <div class="bars">
+              <div class="bar"><span>Reading</span><div class="barline"><i id="barR"></i></div><b id="txtR">0%</b></div>
+              <div class="bar"><span>Listening</span><div class="barline"><i id="barL"></i></div><b id="txtL">0%</b></div>
+              <div class="bar"><span>Speaking</span><div class="barline"><i id="barS"></i></div><b id="txtS">0%</b></div>
+              <div class="bar"><span>Writing</span><div class="barline"><i id="barW"></i></div><b id="txtW">0%</b></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Подписки -->
+        <section class="acc-panel" id="tab-plans">
+          <div class="card">
+            <h3>Текущий план</h3>
+            <div id="planBox" class="planbox">Здесь появится ваша подписка после покупки.</div>
+            <div class="gap8"></div>
+            <a class="btn btn--ghost" href="./pricing.html">Купить план</a>
+            <button class="btn btn--primary" id="startTrial">Активировать тестовый план</button>
+
+            <div class="gap8"></div>
+            <label class="field">
+              <span>Купон</span>
+              <div class="coupon">
+                <input class="inp" id="coupon" placeholder="Введите купон"/>
+                <button class="btn btn--primary" id="applyCoupon">Применить</button>
+              </div>
+            </label>
+            <div id="couponMsg" class="muted small"></div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+  </section>
+</main>
+
+  <!-- ===== ФУТЕР ===== -->
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-left">
+      <img src="./assets/images/logo.png" alt="Логотип">
+      <span>TOEFL iBT</span>
+    </div>
+
+    <nav class="footer-nav">
+      <a href="./faq.html">FAQ</a>
+      <a href="./policy.html">Политика</a>
+      <a href="./terms.html">Условия</a>
+      <a href="./refund.html">Возврат</a>
+      <a href="./contacts.html">Контакты</a>
+    </nav>
+
+<div class="footer-cta">
+  <a class="btn btn--ghost" href="https://t.me/topchanistan" target="_blank" rel="noopener noreferrer">
+    Связаться с поддержкой
+  </a>
+  <a class="btn btn--primary" href="./pricing.html">Купить план</a>
+</div>
+
+
+    <div class="footer-copy">© 2025 TOEFL iBT Platform</div>
+  </div>
+</footer>
+<script src="./js/app.js"></script>
+</body>
+</html>

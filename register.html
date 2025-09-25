@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Регистрация — EduPlatform</title>
+  <link rel="stylesheet" href="./css/style.css"/>
+</head>
+<body class="auth-page">
+<header class="site-header">
+  <div class="container header-row">
+    <a class="logo" href="./index.html"><img src="./assets/images/logo1.png" alt=""/><span>EduPlatform</span></a>
+    <nav class="nav" id="nav">
+      <a class="nav__link" href="./index.html">Главная</a>
+      <a class="nav__link" href="./search.html">Поиск</a>
+      <a class="nav__link" href="./fulltest.html">Диагностический тест</a>
+      <a class="nav__link" href="./pricing.html">Планы</a>
+      <a class="nav__link" href="./support.html">Поддержка & FAQ</a>
+      <a class="nav__cta" href="./login.html">Войти</a>
+    </nav>
+    <button class="burger" id="burger" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+  <section class="container auth-card">
+    <h1>Регистрация</h1>
+    <p class="muted">Создайте аккаунт, чтобы видеть прогресс и рекомендации.</p>
+
+    <form id="registerForm" novalidate>
+      <label class="field">
+        <span>Имя</span>
+        <input type="text" name="name" required placeholder="Ваше имя" autocomplete="name"/>
+      </label>
+
+      <label class="field">
+        <span>Email</span>
+        <input type="email" name="email" required placeholder="you@mail.com" autocomplete="email"/>
+      </label>
+
+      <label class="field">
+        <span>Пароль</span>
+        <div class="passwrap">
+          <input type="password" name="password" required minlength="6" placeholder="Минимум 6 символов" autocomplete="new-password"/>
+          <button class="passshow" type="button" aria-label="Показать пароль">👁</button>
+        </div>
+      </label>
+
+      <label class="check">
+        <input type="checkbox" name="agree" required/>
+        <span>Соглашаюсь с <a href="./terms.html" target="_blank">условиями</a> и <a href="./policy.html" target="_blank">политикой</a></span>
+      </label>
+
+      <button class="btn btn--primary btn--block" type="submit">Создать аккаунт</button>
+      <div class="auth-or"><span>или</span></div>
+
+      <div class="socials">
+        <button type="button" class="btn btn--ghost btn--block" data-social="google">Продолжить с Google</button>
+      </div>
+
+      <p class="muted small">Уже есть аккаунт? <a href="./login.html">Войти</a></p>
+    </form>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-left">
+      <img src="./assets/images/logo.png" alt="Логотип">
+      <span>EduPlatform</span>
+    </div>
+
+    <nav class="footer-nav">
+      <a href="./faq.html">FAQ</a>
+      <a href="./policy.html">Политика</a>
+      <a href="./terms.html">Условия</a>
+      <a href="./refund.html">Возврат</a>
+      <a href="./contacts.html">Контакты</a>
+    </nav>
+
+<div class="footer-cta">
+  <a class="btn btn--ghost" href="https://t.me/topchanistan" target="_blank" rel="noopener noreferrer">
+    Связаться с поддержкой
+  </a>
+  <a class="btn btn--primary" href="./pricing.html">Купить план</a>
+</div>
+
+
+    <div class="footer-copy">© 2025 TOEFL iBT Platform</div>
+  </div>
+</footer>
+<script src="./js/app.js"></script>
+</body>
+</html>
